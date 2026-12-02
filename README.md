@@ -1,5 +1,5 @@
 # Artwork downloads
 
-[Download the Pain vs. Itachi engine project](Pain_vs_Itachi_Engine_Animation.zip).
+[Download the updated Pain vs. Itachi engine project ZIP](Pain_vs_Itachi_Engine_Animation_v2.zip).
 
-Extract the ZIP and follow the included `README.txt` to render the three-second test in Engine-completed.
+If you already have the original assets, [download the updated project.anim.json](project.anim.json) and replace the old project file beside the existing `assets` folder. The ZIP includes preview and 1080p export commands.
